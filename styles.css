@@ -1,0 +1,54 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #0f0f0f0f;
+}
+
+.header-box {
+    background: yellow;
+    height: 100px;
+}
+
+.content {
+    display: flex;
+    gap: 10px;
+    height: 500px;
+}
+
+.sidebar {
+    flex: 1;
+}
+
+.main {
+    flex: 3;
+}
+
+.sidebar-box {
+    background: blue;
+    width: 100%;
+    height: 100%;
+}
+
+.main-box {
+    background: green;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    width: 300px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+
+.footer-box {
+    background: red;
+    height: 100px;
+}
